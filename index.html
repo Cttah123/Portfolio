@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attah Attah - Portfolio</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Attah Attah</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me and Skills</h2>
+    <p>Hello! I'm Attah Attah, a passionate web developer, student/etc. I enjoy learning and building web-based solutions.</p>
+    <p>I'm skilled in Javascript, HTML, CSS, and a bit of cybersecurity! Look below to see my projects so far!</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="project">
+      <div style="text-align:center;">
+        <h1>Projects</h1>
+      </div>
+    <h3>JavaScript Event Project</h3>
+    <button class="toggle-btn">Show Details</button>
+    <div class="project-details hidden">
+      <p>This is a project about Javascript events</p>
+      <a href="https://attah459.github.io/JavaScript_Events" target="_blank" class="toggle-btn">View JavaScript Events Project</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>Accessible Registration Forms</h3>
+    <button class="toggle-btn">Show Details</button>
+    <div class="project-details hidden">
+      <p>This is a project about accessible registration forms</p>
+      <a href="https://attah459.github.io/accessible-registration" target="_blank" class="toggle-btn">View Accessible Registration Project</a>
+    </div>
+  </div>
+
+  <div class="project">
+  <h3>My Very First Webpage!</h3>
+  <button class="toggle-btn">Show Details</button>
+  <div class="project-details hidden">
+    <p>This is a project about my first webpage</p>
+    <a href="https://attah459.github.io/my-first-webpage" target="_blank" class="toggle-btn">View My First Webpage Project</a>
+  </div>
+</div>
+
+<div class="project">
+  <h3>Project about saving and loading data!</h3>
+  <button class="toggle-btn">Show Details</button>
+  <div class="project-details hidden">
+    <p>This is a project for saving and loading data: </p>
+    <a href="https://attah459.github.io/CPAN134-assignment-2" target="_blank" class="toggle-btn">View CPAN134 Assignment 2 Project</a>
+  </div>
+</div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <div class="error-message" id="emailError"></div>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" required></textarea>
+    <div class="error-message" id="messageError"></div>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Attah Attah. All rights reserved.</p>
+  </footer>
+
+
+  <button id="darkModeToggle">Dark Mode</button>
+
+  
+</body>
+</html>
